@@ -69,3 +69,9 @@ fn main() -> anyhow::Result<()>{
 
     Ok(())
 }
+
+
+//todo:
+//  rewrite parts with error handling to use anyhow
+//  make it upload fonts
+//  make it append font style at random
